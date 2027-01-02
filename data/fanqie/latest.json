@@ -1,27 +1,28 @@
 {
-  "update_time": "2027-01-01 12:21:37",
-  "update_date": "2027-01-01",
+  "update_time": "2027-01-02 11:53:05",
+  "update_date": "2027-01-02",
   "total_count": 18,
   "source": "番茄小说书库·完结作品（按最新排序）",
   "source_url": "https://fanqienovel.com/library/stat0/page_1?sort=newest",
   "platform": "fanqie",
   "platform_name": "番茄小说",
   "tag_stats": {
-    "都市脑洞": 1,
-    "游戏体育": 1,
-    "豪门总裁": 2,
-    "悬疑脑洞": 2,
-    "双女主": 1,
-    "都市高武": 1,
-    "宫斗宅斗": 2,
-    "古风世情": 1,
-    "职场婚恋": 1,
+    "种田": 1,
+    "宫斗宅斗": 1,
+    "现言脑洞": 2,
+    "玄幻言情": 1,
+    "都市日常": 2,
     "女频悬疑": 1,
     "历史古代": 1,
     "传统玄幻": 1,
-    "玄幻言情": 1,
-    "都市日常": 1,
-    "科幻末世": 1
+    "职场婚恋": 1,
+    "都市脑洞": 1,
+    "都市高武": 1,
+    "古言脑洞": 1,
+    "双男主": 1,
+    "悬疑脑洞": 1,
+    "未分类": 1,
+    "玄幻脑洞": 1
   },
   "gender_stats": {
     "未知": 18
@@ -41,579 +42,375 @@
   "books": [
     {
       "rank": 1,
-      "book_id": "7686029142487206937",
-      "book_name": "反派：局潜规则，靠贴贴敌",
-      "author": "今九睡",
+      "book_id": "7620726001571466265",
+      "book_name": "野厨娘",
+      "author": "飞飞玉玉",
       "gender": "未知",
-      "primary_tag": "都市脑洞",
-      "secondary_tags": [
-        "都市",
-        "反派",
-        "开局",
-        "无敌",
-        "穿越",
-        "反派主角",
-        "现代"
-      ],
-      "all_tags": [
-        "都市脑洞",
-        "都市",
-        "反派",
-        "开局",
-        "无敌",
-        "穿越",
-        "反派主角",
-        "现代"
-      ],
-      "official_tags": [
-        "都市脑洞",
-        "都市",
-        "反派",
-        "开局",
-        "无敌"
-      ],
-      "genre_tags": [
-        "都市"
-      ],
-      "plot_tags": [
-        "穿越"
-      ],
-      "character_tags": [
-        "反派主角"
-      ],
-      "setting_tags": [
-        "现代"
-      ],
-      "style_tags": [],
-      "inferred_tags": [
-        "都市",
-        "穿越",
-        "反派主角",
-        "现代"
-      ],
-      "abstract": "【都市+财阀反派+神豪+多女配+无脑爽】先说结论：这年头的气运之子，脑子都不太好使。顾长歌穿越成反派...",
-      "status": "完结",
-      "creation_status": 0,
-      "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
-      "completed_detected_date": null,
-      "last_chapter_time": "1798774818",
-      "word_count": ".",
-      "read_count": "读",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o0facda8dcdd724363944dd8782597c35~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863808&x-signature=QBxlNL9z8afYCMCEy3x7nUb25iA%3D",
-      "book_url": "https://fanqienovel.com/page/7686029142487206937",
-      "rank_change": null,
-      "history_days": 3
-    },
-    {
-      "rank": 2,
-      "book_id": "7723026165719387198",
-      "book_name": "岛求：船舅级",
-      "author": "深夜煮梦",
-      "gender": "未知",
-      "primary_tag": "游戏体育",
-      "secondary_tags": [
-        "求生",
-        "系统",
-        "穿越",
-        "升级流"
-      ],
-      "all_tags": [
-        "游戏体育",
-        "求生",
-        "系统",
-        "穿越",
-        "升级流"
-      ],
-      "official_tags": [
-        "游戏体育",
-        "求生",
-        "系统",
-        "穿越"
-      ],
-      "genre_tags": [],
-      "plot_tags": [
-        "升级流"
-      ],
-      "character_tags": [],
-      "setting_tags": [],
-      "style_tags": [],
-      "inferred_tags": [
-        "升级流"
-      ],
-      "abstract": "【海岛求生】【海鲜摊主】【暴爽】【双人绑定】【郎舅】江跃进穿进恶海，抽中全服最废三混破渔船。升级要木...",
-      "status": "完结",
-      "creation_status": 0,
-      "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
-      "completed_detected_date": null,
-      "last_chapter_time": "1798774800",
-      "word_count": ".",
-      "read_count": "未读",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2ob74325ce38d489448e3aef259656c85a~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863809&x-signature=PVkv7dde1N8%2FiOFhCxLh7CppJH8%3D",
-      "book_url": "https://fanqienovel.com/page/7723026165719387198",
-      "rank_change": "new",
-      "history_days": 1
-    },
-    {
-      "rank": 3,
-      "book_id": "7682426466721598488",
-      "book_name": "妹宝肆，禁吻樱",
-      "author": "鱼",
-      "gender": "未知",
-      "primary_tag": "豪门总裁",
-      "secondary_tags": [
-        "现代言情",
-        "重生",
-        "甜宠",
-        "1v1"
-      ],
-      "all_tags": [
-        "豪门总裁",
-        "现代言情",
-        "重生",
-        "甜宠",
-        "1v1"
-      ],
-      "official_tags": [
-        "豪门总裁",
-        "现代言情",
-        "重生",
-        "甜宠",
-        "1v1"
-      ],
-      "genre_tags": [
-        "现代言情"
-      ],
-      "plot_tags": [
-        "重生"
-      ],
-      "character_tags": [],
-      "setting_tags": [],
-      "style_tags": [],
-      "inferred_tags": [
-        "现代言情",
-        "重生"
-      ],
-      "abstract": "【妹宝和叔·重生赎爱·年龄差·甜宠微涩】前世的蒲樱，恨透了周孟頫周孟頫是父亲带回家的一条丧家瘟犬是他...",
-      "status": "完结",
-      "creation_status": 0,
-      "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
-      "completed_detected_date": null,
-      "last_chapter_time": "1798775297",
-      "word_count": ".",
-      "read_count": ".读",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o2c5720333f745d2bbc7daa84f137b897~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863810&x-signature=GHH%2BhOOy4AMfyScPiUUuEB3zlhU%3D",
-      "book_url": "https://fanqienovel.com/page/7682426466721598488",
-      "rank_change": "new",
-      "history_days": 1
-    },
-    {
-      "rank": 4,
-      "book_id": "7634592240089697305",
-      "book_name": "梦境迷雾",
-      "author": "豪",
-      "gender": "未知",
-      "primary_tag": "悬疑脑洞",
-      "secondary_tags": [
-        "悬疑",
-        "悬疑恋爱",
-        "灵异"
-      ],
-      "all_tags": [
-        "悬疑脑洞",
-        "悬疑",
-        "悬疑恋爱",
-        "灵异"
-      ],
-      "official_tags": [
-        "悬疑脑洞",
-        "悬疑",
-        "悬疑恋爱",
-        "灵异"
-      ],
-      "genre_tags": [],
-      "plot_tags": [],
-      "character_tags": [],
-      "setting_tags": [],
-      "style_tags": [],
-      "inferred_tags": [],
-      "abstract": "陆晴曦睁开眼的时候，嘴里还残留着火锅的麻辣味。 她记得自己明明在宿舍跟室友涮毛肚来着，怎么一转眼就躺...",
-      "status": "完结",
-      "creation_status": 0,
-      "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
-      "completed_detected_date": null,
-      "last_chapter_time": "1798774087",
-      "word_count": ".",
-      "read_count": "未读",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o488711f96abb9ff340d0ef8442f09880~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863811&x-signature=A98Id3PLE1cWkTOTEmwvOl6REyI%3D",
-      "book_url": "https://fanqienovel.com/page/7634592240089697305",
-      "rank_change": "new",
-      "history_days": 1
-    },
-    {
-      "rank": 5,
-      "book_id": "7652039607751560254",
-      "book_name": "恶役姐疯批缠",
-      "author": "提笔春秋客",
-      "gender": "未知",
-      "primary_tag": "双女主",
-      "secondary_tags": [
-        "甜宠",
-        "青梅竹马",
-        "大小姐",
-        "现代"
-      ],
-      "all_tags": [
-        "双女主",
-        "甜宠",
-        "青梅竹马",
-        "大小姐",
-        "现代"
-      ],
-      "official_tags": [
-        "双女主",
-        "甜宠",
-        "青梅竹马",
-        "大小姐",
-        "现代"
-      ],
-      "genre_tags": [],
-      "plot_tags": [],
-      "character_tags": [],
-      "setting_tags": [],
-      "style_tags": [],
-      "inferred_tags": [],
-      "abstract": "【百合+全员疯批且痴女+大小姐+甜文+修罗场+狗血】洛星野嚣张跋扈，绝对的大小姐，绝对的恶役。但她不...",
-      "status": "完结",
-      "creation_status": 0,
-      "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
-      "completed_detected_date": null,
-      "last_chapter_time": "1798773904",
-      "word_count": ".",
-      "read_count": "读",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2ob66946e99e452c63f8a3a8c28bccc6e7~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863812&x-signature=k%2BiWn1BZTKWR3IVS7dA9QJQLe8M%3D",
-      "book_url": "https://fanqienovel.com/page/7652039607751560254",
-      "rank_change": "new",
-      "history_days": 1
-    },
-    {
-      "rank": 6,
-      "book_id": "7644517226011184152",
-      "book_name": "限，交",
-      "author": "北漠隔绝",
-      "gender": "未知",
-      "primary_tag": "都市高武",
-      "secondary_tags": [
-        "都市",
-        "扮猪吃虎",
-        "天才",
-        "都市异能",
-        "系统",
-        "现代",
-        "爽文"
-      ],
-      "all_tags": [
-        "都市高武",
-        "都市",
-        "扮猪吃虎",
-        "天才",
-        "都市异能",
-        "系统",
-        "现代",
-        "爽文"
-      ],
-      "official_tags": [
-        "都市高武",
-        "都市",
-        "扮猪吃虎",
-        "天才",
-        "都市异能"
-      ],
-      "genre_tags": [
-        "都市"
-      ],
-      "plot_tags": [
-        "系统"
-      ],
-      "character_tags": [],
-      "setting_tags": [
-        "现代"
-      ],
-      "style_tags": [
-        "爽文"
-      ],
-      "inferred_tags": [
-        "都市",
-        "系统",
-        "现代",
-        "爽文"
-      ],
-      "abstract": "【都市高武】【系统】【扮猪吃虎】【上交国家】【无敌爽文】十八岁觉醒仪式，苏远觉醒全网公认最废的E级辅...",
-      "status": "完结",
-      "creation_status": 0,
-      "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
-      "completed_detected_date": null,
-      "last_chapter_time": "1798773862",
-      "word_count": ".",
-      "read_count": "未读",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o15c451e694e98904a88f6d84949d8fa7~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863813&x-signature=QKxHE1hbtOZOzfWTmFzAvWTpAqI%3D",
-      "book_url": "https://fanqienovel.com/page/7644517226011184152",
-      "rank_change": "new",
-      "history_days": 1
-    },
-    {
-      "rank": 7,
-      "book_id": "7724705431217507352",
-      "book_name": "妃？哭包顺抢皇",
-      "author": "级封号斗罗",
-      "gender": "未知",
-      "primary_tag": "宫斗宅斗",
+      "primary_tag": "种田",
       "secondary_tags": [
         "古代言情",
-        "重生",
-        "复仇"
+        "乡村",
+        "美食",
+        "厨娘"
       ],
       "all_tags": [
-        "宫斗宅斗",
+        "种田",
         "古代言情",
-        "重生",
-        "复仇"
+        "乡村",
+        "美食",
+        "厨娘"
       ],
       "official_tags": [
-        "宫斗宅斗"
+        "种田",
+        "古代言情",
+        "乡村",
+        "美食",
+        "厨娘"
       ],
       "genre_tags": [
         "古代言情"
       ],
       "plot_tags": [
-        "重生",
-        "复仇"
+        "种田",
+        "美食"
       ],
       "character_tags": [],
       "setting_tags": [],
       "style_tags": [],
       "inferred_tags": [
         "古代言情",
-        "重生",
-        "复仇"
+        "种田",
+        "美食"
       ],
-      "abstract": "【宫斗+胎穿+大佬重生+扮猪吃虎+嚣张母妃+团宠+反差萌+权谋+复仇+女帝】前世铁血暗卫统领一朝身死...",
+      "abstract": "#古言种田｜随身灵泉｜萌宠灵兽｜退婚逆袭｜猎户男主｜美食｜经商致富山野食材发家致富，被最猎户独宠一生...",
       "status": "完结",
       "creation_status": 0,
       "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
+      "first_seen_date": "2027-01-02",
       "completed_detected_date": null,
-      "last_chapter_time": "1798772884",
-      "word_count": ".",
-      "read_count": "未读",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o489d1694fa480d4b5f1bfc0c2671e589~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863813&x-signature=hmc5%2Bj%2F1WmbZdNKp7wP2IPmhei8%3D",
-      "book_url": "https://fanqienovel.com/page/7724705431217507352",
+      "last_chapter_time": "1798859638",
+      "word_count": ".",
+      "read_count": "读",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o3879af13c31a7bd3111fdf62f6f3dad1~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948468&x-signature=4et2GSaRfsO3pf3IfeOJ4dNwQsY%3D",
+      "book_url": "https://fanqienovel.com/page/7620726001571466265",
       "rank_change": "new",
       "history_days": 1
     },
     {
-      "rank": 8,
-      "book_id": "7723982489445731353",
-      "book_name": "躺，皇帝捧昭嫔",
-      "author": "干",
+      "rank": 2,
+      "book_id": "7584469924001614910",
+      "book_name": "红笺错",
+      "author": "染景柒",
       "gender": "未知",
       "primary_tag": "宫斗宅斗",
       "secondary_tags": [
-        "独宠",
-        "宠妻",
-        "历史古代",
-        "多女主"
+        "古代言情",
+        "逃婚",
+        "契约婚姻"
       ],
       "all_tags": [
         "宫斗宅斗",
-        "独宠",
-        "宠妻",
-        "历史古代",
-        "多女主"
+        "古代言情",
+        "逃婚",
+        "契约婚姻"
       ],
       "official_tags": [
         "宫斗宅斗",
-        "独宠",
-        "宠妻"
+        "古代言情",
+        "逃婚",
+        "契约婚姻"
       ],
-      "genre_tags": [
-        "历史古代"
-      ],
+      "genre_tags": [],
       "plot_tags": [],
-      "character_tags": [
-        "多女主"
-      ],
+      "character_tags": [],
       "setting_tags": [],
       "style_tags": [],
-      "inferred_tags": [
-        "历史古代",
-        "多女主"
-      ],
-      "abstract": "【装傻咸鱼x腹黑帝王 | 十年养成/掉马互撩】楚景澜作为大楚天子，冷面多疑，手腕铁血。后宫妃嫔争奇斗...",
+      "inferred_tags": [],
+      "abstract": "新作品出炉，欢迎大家前往番茄小说阅读我的作品，希望大家能够喜欢，你们的关注是我写作的动力，我会努力讲...",
       "status": "完结",
       "creation_status": 0,
       "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
+      "first_seen_date": "2027-01-02",
       "completed_detected_date": null,
-      "last_chapter_time": "1798772812",
-      "word_count": ".",
+      "last_chapter_time": "1798859492",
+      "word_count": ".",
       "read_count": "未读",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o889a562cd8a80539a67293086e34b0a9~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863814&x-signature=QHiDTii9PzFUpJQQY4p%2B13T%2BU5w%3D",
-      "book_url": "https://fanqienovel.com/page/7723982489445731353",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o5db3bfbecd9fd606f14a9c48900cd2bd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948469&x-signature=JN4w4FXsVbZcBFoj%2BbmwwicXAkU%3D",
+      "book_url": "https://fanqienovel.com/page/7584469924001614910",
       "rank_change": "new",
       "history_days": 1
+    },
+    {
+      "rank": 3,
+      "book_id": "7690060974555925528",
+      "book_name": "星际兽：兽病",
+      "author": "甜橙",
+      "gender": "未知",
+      "primary_tag": "现言脑洞",
+      "secondary_tags": [
+        "现代言情",
+        "星际",
+        "病娇",
+        "幻想言情",
+        "科幻末世",
+        "未来"
+      ],
+      "all_tags": [
+        "现言脑洞",
+        "现代言情",
+        "星际",
+        "病娇",
+        "幻想言情",
+        "科幻末世",
+        "未来"
+      ],
+      "official_tags": [
+        "现言脑洞",
+        "现代言情",
+        "星际",
+        "病娇",
+        "幻想言情"
+      ],
+      "genre_tags": [
+        "科幻末世"
+      ],
+      "plot_tags": [],
+      "character_tags": [],
+      "setting_tags": [
+        "未来"
+      ],
+      "style_tags": [],
+      "inferred_tags": [
+        "科幻末世",
+        "未来"
+      ],
+      "abstract": "1vn全洁｜雌尊｜女主武力最强｜奸商女主｜全员救赎　　易简，海蓝星最高执政官，S65星系第一理事，联...",
+      "status": "完结",
+      "creation_status": 0,
+      "completion_type": "基准快照",
+      "first_seen_date": "2027-01-02",
+      "completed_detected_date": null,
+      "last_chapter_time": "1798860567",
+      "word_count": ".",
+      "read_count": "读",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o1067f97d3ef8daff8568d51049c4628f~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948470&x-signature=0k18gsn%2FVcUih8PcGqOiLG7eHWI%3D",
+      "book_url": "https://fanqienovel.com/page/7690060974555925528",
+      "rank_change": "new",
+      "history_days": 1
+    },
+    {
+      "rank": 4,
+      "book_id": "7704250384121875480",
+      "book_name": "拒嫁鬼王？连夜抓冥婚",
+      "author": "蓝鸢桦",
+      "gender": "未知",
+      "primary_tag": "玄幻言情",
+      "secondary_tags": [
+        "幻想言情",
+        "古色古香"
+      ],
+      "all_tags": [
+        "玄幻言情",
+        "幻想言情",
+        "古色古香"
+      ],
+      "official_tags": [
+        "玄幻言情",
+        "幻想言情",
+        "古色古香"
+      ],
+      "genre_tags": [],
+      "plot_tags": [],
+      "character_tags": [],
+      "setting_tags": [],
+      "style_tags": [],
+      "inferred_tags": [],
+      "abstract": "苏晚棠死后变成游魂。最大的愿望就是远离生前那个日日找茬的世家公子谢寂渊。谁知她刚飘出坟头，就被人用冥...",
+      "status": "完结",
+      "creation_status": 0,
+      "completion_type": "基准快照",
+      "first_seen_date": "2027-01-02",
+      "completed_detected_date": null,
+      "last_chapter_time": "1798858837",
+      "word_count": ".",
+      "read_count": "未读",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o22df088970e734a9f41a37204f1dbc2e~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948472&x-signature=mM9bFSpPQmHyr%2FAL22m6%2BK2LMu4%3D",
+      "book_url": "https://fanqienovel.com/page/7704250384121875480",
+      "rank_change": 12,
+      "history_days": 4
+    },
+    {
+      "rank": 5,
+      "book_id": "7693900515985345560",
+      "book_name": "兽医",
+      "author": "参博司徒睿",
+      "gender": "未知",
+      "primary_tag": "都市日常",
+      "secondary_tags": [
+        "乡村",
+        "神医"
+      ],
+      "all_tags": [
+        "都市日常",
+        "乡村",
+        "神医"
+      ],
+      "official_tags": [
+        "都市日常",
+        "乡村",
+        "神医"
+      ],
+      "genre_tags": [],
+      "plot_tags": [],
+      "character_tags": [],
+      "setting_tags": [],
+      "style_tags": [],
+      "inferred_tags": [],
+      "abstract": "许大年，二十八岁，磨盘村兽医站唯一的在编兽医。村长闪了腰，全村把他架上了炕头——从此十里八乡都知道：...",
+      "status": "完结",
+      "creation_status": 0,
+      "completion_type": "基准快照",
+      "first_seen_date": "2027-01-02",
+      "completed_detected_date": null,
+      "last_chapter_time": "1798858837",
+      "word_count": ".",
+      "read_count": "未读",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2od80913b6c45cfa94cb4d0c05d6617c66~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948473&x-signature=31HJ%2BeZ%2B8PvHrSGdl7Hqnc%2Bjdo8%3D",
+      "book_url": "https://fanqienovel.com/page/7693900515985345560",
+      "rank_change": 12,
+      "history_days": 4
+    },
+    {
+      "rank": 6,
+      "book_id": "7693091854874577944",
+      "book_name": "待考",
+      "author": "申流",
+      "gender": "未知",
+      "primary_tag": "女频悬疑",
+      "secondary_tags": [
+        "乡村",
+        "推理",
+        "破案"
+      ],
+      "all_tags": [
+        "女频悬疑",
+        "乡村",
+        "推理",
+        "破案"
+      ],
+      "official_tags": [
+        "女频悬疑",
+        "乡村",
+        "推理",
+        "破案"
+      ],
+      "genre_tags": [],
+      "plot_tags": [],
+      "character_tags": [],
+      "setting_tags": [],
+      "style_tags": [],
+      "inferred_tags": [],
+      "abstract": "停职待查的市局法医苏昭连夜赶回长庚村奔丧，父亲苏长庚却被草草定性为守夜时心梗发作。守夜人一句",
+      "status": "完结",
+      "creation_status": 0,
+      "completion_type": "基准快照",
+      "first_seen_date": "2027-01-02",
+      "completed_detected_date": null,
+      "last_chapter_time": "1798858836",
+      "word_count": ".",
+      "read_count": "未读",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o48d74c880387278f2a2c091aea1019dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948474&x-signature=%2FkW9ZjFddXnLxMxE1L8ViGvx6mE%3D",
+      "book_url": "https://fanqienovel.com/page/7693091854874577944",
+      "rank_change": 7,
+      "history_days": 5
+    },
+    {
+      "rank": 7,
+      "book_id": "7673415889546398745",
+      "book_name": "刀笔吏",
+      "author": "星河观澜",
+      "gender": "未知",
+      "primary_tag": "历史古代",
+      "secondary_tags": [
+        "历史",
+        "架空"
+      ],
+      "all_tags": [
+        "历史古代",
+        "历史",
+        "架空"
+      ],
+      "official_tags": [
+        "历史古代",
+        "历史",
+        "架空"
+      ],
+      "genre_tags": [],
+      "plot_tags": [],
+      "character_tags": [],
+      "setting_tags": [],
+      "style_tags": [],
+      "inferred_tags": [],
+      "abstract": "十年前，掌天下漕账的沈氏被构陷通敌，满门获罪，唯有幼子沈惊鸿活了下来。十年后，他改名季安，考入户部，...",
+      "status": "完结",
+      "creation_status": 0,
+      "completion_type": "基准快照",
+      "first_seen_date": "2027-01-02",
+      "completed_detected_date": null,
+      "last_chapter_time": "1798858836",
+      "word_count": ".",
+      "read_count": "未读",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o107c53de6ea576ab9507f12bb3196bd0~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948475&x-signature=QsrGxztebZh2MIffKHAcY0%2B%2B8YY%3D",
+      "book_url": "https://fanqienovel.com/page/7673415889546398745",
+      "rank_change": 7,
+      "history_days": 8
+    },
+    {
+      "rank": 8,
+      "book_id": "7651128690100685849",
+      "book_name": "",
+      "author": "喆圣",
+      "gender": "未知",
+      "primary_tag": "传统玄幻",
+      "secondary_tags": [
+        "玄幻",
+        "架空",
+        "东方玄幻"
+      ],
+      "all_tags": [
+        "传统玄幻",
+        "玄幻",
+        "架空",
+        "东方玄幻"
+      ],
+      "official_tags": [
+        "传统玄幻",
+        "玄幻",
+        "架空",
+        "东方玄幻"
+      ],
+      "genre_tags": [],
+      "plot_tags": [],
+      "character_tags": [],
+      "setting_tags": [],
+      "style_tags": [],
+      "inferred_tags": [],
+      "abstract": "八十一家锁死修行资格，二十七部把人押进税役矿炉，九州法网追捕每一个无家之人。陈不周原是式微旁脉少年，...",
+      "status": "完结",
+      "creation_status": 0,
+      "completion_type": "基准快照",
+      "first_seen_date": "2027-01-02",
+      "completed_detected_date": null,
+      "last_chapter_time": "1798858836",
+      "word_count": ".",
+      "read_count": "未读",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o28c8284e754ac671ab2eee6ccaaa77a0~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948476&x-signature=m4MmLlymNhvALKLDTbeLZma%2FoGo%3D",
+      "book_url": "https://fanqienovel.com/page/7651128690100685849",
+      "rank_change": 7,
+      "history_days": 7
     },
     {
       "rank": 9,
-      "book_id": "7573475580289485849",
-      "book_name": "吵，佬叔宠",
-      "author": "灯黑黑",
-      "gender": "未知",
-      "primary_tag": "豪门总裁",
-      "secondary_tags": [
-        "现代言情",
-        "宠妻",
-        "豪门世家",
-        "大佬"
-      ],
-      "all_tags": [
-        "豪门总裁",
-        "现代言情",
-        "宠妻",
-        "豪门世家",
-        "大佬"
-      ],
-      "official_tags": [
-        "豪门总裁",
-        "现代言情",
-        "宠妻",
-        "豪门世家",
-        "大佬"
-      ],
-      "genre_tags": [],
-      "plot_tags": [],
-      "character_tags": [],
-      "setting_tags": [],
-      "style_tags": [],
-      "inferred_tags": [],
-      "abstract": "实体待出【爹系x年龄差8岁】景格20年的人生只有三件事：上学跳级，远离霸凌她的女生。工作赚钱，逃离她...",
-      "status": "完结",
-      "creation_status": 0,
-      "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
-      "completed_detected_date": null,
-      "last_chapter_time": "1798772674",
-      "word_count": ".",
-      "read_count": ".读",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/abed9f82b653b60ee653f344dc63a6ca~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863815&x-signature=GqluEn0SKTnmDmCCqVo1JH8NPCo%3D",
-      "book_url": "https://fanqienovel.com/page/7573475580289485849",
-      "rank_change": "new",
-      "history_days": 1
-    },
-    {
-      "rank": 10,
-      "book_id": "7723415933720464446",
-      "book_name": "喜朝凰",
-      "author": "执棋",
-      "gender": "未知",
-      "primary_tag": "古风世情",
-      "secondary_tags": [
-        "古代言情",
-        "日久生情",
-        "厨娘",
-        "美食",
-        "历史古代"
-      ],
-      "all_tags": [
-        "古风世情",
-        "古代言情",
-        "日久生情",
-        "厨娘",
-        "美食",
-        "历史古代"
-      ],
-      "official_tags": [
-        "古风世情",
-        "古代言情",
-        "日久生情",
-        "厨娘",
-        "美食"
-      ],
-      "genre_tags": [
-        "历史古代"
-      ],
-      "plot_tags": [],
-      "character_tags": [],
-      "setting_tags": [],
-      "style_tags": [],
-      "inferred_tags": [
-        "历史古代"
-      ],
-      "abstract": "三百年前，有人偷走了全天下的欢喜。三百年后，太子大婚，掌勺的是三天前被他退婚的小厨娘。她端出一个烤红...",
-      "status": "完结",
-      "creation_status": 0,
-      "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
-      "completed_detected_date": null,
-      "last_chapter_time": "1798772536",
-      "word_count": ".",
-      "read_count": "未读",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o4aab0eafa5564bd39fd51d3ed11fad92~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863815&x-signature=feTbjuMpCf%2BkU%2FjvVNHauaYktPk%3D",
-      "book_url": "https://fanqienovel.com/page/7723415933720464446",
-      "rank_change": "new",
-      "history_days": 1
-    },
-    {
-      "rank": 11,
-      "book_id": "7724017959412190232",
-      "book_name": "规则怪谈：挂",
-      "author": "",
-      "gender": "未知",
-      "primary_tag": "悬疑脑洞",
-      "secondary_tags": [
-        "系统",
-        "灵异",
-        "规则怪谈"
-      ],
-      "all_tags": [
-        "悬疑脑洞",
-        "系统",
-        "灵异",
-        "规则怪谈"
-      ],
-      "official_tags": [
-        "悬疑脑洞",
-        "系统",
-        "灵异",
-        "规则怪谈"
-      ],
-      "genre_tags": [],
-      "plot_tags": [],
-      "character_tags": [],
-      "setting_tags": [],
-      "style_tags": [],
-      "inferred_tags": [],
-      "abstract": "“小伙子，你少找了我一分钱。”十八块的烟，客人给了二十，陈风找了两块。等客人按下确认键，把那张二十的...",
-      "status": "完结",
-      "creation_status": 0,
-      "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
-      "completed_detected_date": null,
-      "last_chapter_time": "1798772437",
-      "word_count": ".",
-      "read_count": "未读",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o306ea3859f4a8446fc9012515f81bc7c~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863816&x-signature=d7NgvL8joDIOHEGPmrOkuOLr2Xs%3D",
-      "book_url": "https://fanqienovel.com/page/7724017959412190232",
-      "rank_change": "new",
-      "history_days": 1
-    },
-    {
-      "rank": 12,
       "book_id": "7564654138693274686",
       "book_name": "异域枕",
       "author": "二阵",
@@ -649,250 +446,471 @@
       "status": "完结",
       "creation_status": 0,
       "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
+      "first_seen_date": "2027-01-02",
       "completed_detected_date": null,
-      "last_chapter_time": "1798772436",
-      "word_count": ".",
+      "last_chapter_time": "1798858836",
+      "word_count": ".",
       "read_count": "未读",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o64e14d5b18876e1d9503adaef4e2aca5~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863817&x-signature=l4bR6FIW8mYQxrPkWE5crHe3A0s%3D",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o64e14d5b18876e1d9503adaef4e2aca5~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948477&x-signature=R4WNhGBMgVyAnqnIsxpOn%2BJvE5o%3D",
       "book_url": "https://fanqienovel.com/page/7564654138693274686",
+      "rank_change": 3,
+      "history_days": 3
+    },
+    {
+      "rank": 10,
+      "book_id": "7724699116244044824",
+      "book_name": "末疯：局系统扇巴！",
+      "author": "沐沐提笔",
+      "gender": "未知",
+      "primary_tag": "现言脑洞",
+      "secondary_tags": [
+        "女强",
+        "病娇",
+        "虐渣",
+        "强强",
+        "科幻末世",
+        "系统",
+        "穿越",
+        "末世"
+      ],
+      "all_tags": [
+        "现言脑洞",
+        "女强",
+        "病娇",
+        "虐渣",
+        "强强",
+        "科幻末世",
+        "系统",
+        "穿越",
+        "末世"
+      ],
+      "official_tags": [
+        "现言脑洞",
+        "女强",
+        "病娇",
+        "虐渣",
+        "强强"
+      ],
+      "genre_tags": [
+        "科幻末世"
+      ],
+      "plot_tags": [
+        "系统",
+        "穿越"
+      ],
+      "character_tags": [],
+      "setting_tags": [
+        "末世"
+      ],
+      "style_tags": [],
+      "inferred_tags": [
+        "科幻末世",
+        "系统",
+        "穿越",
+        "末世"
+      ],
+      "abstract": "【穿书】【发疯文学】【微克系末世】【系统助攻】【不圣母】 江梨穿成末世前夕肆意羞辱病弱保镖的恶毒炮灰...",
+      "status": "完结",
+      "creation_status": 0,
+      "completion_type": "基准快照",
+      "first_seen_date": "2027-01-02",
+      "completed_detected_date": null,
+      "last_chapter_time": "1798858690",
+      "word_count": ".",
+      "read_count": "未读",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2odf1efcc0dbb54276dc86696b2a0e7fd4~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948478&x-signature=aG2mwFdUYivjiO6XQRRQAQZfBYE%3D",
+      "book_url": "https://fanqienovel.com/page/7724699116244044824",
+      "rank_change": "new",
+      "history_days": 1
+    },
+    {
+      "rank": 11,
+      "book_id": "7620770352196488254",
+      "book_name": "律，姐抱",
+      "author": "扎",
+      "gender": "未知",
+      "primary_tag": "都市脑洞",
+      "secondary_tags": [
+        "系统",
+        "无脑爽",
+        "都市",
+        "现代言情",
+        "校园"
+      ],
+      "all_tags": [
+        "都市脑洞",
+        "系统",
+        "无脑爽",
+        "都市",
+        "现代言情",
+        "校园"
+      ],
+      "official_tags": [
+        "都市脑洞",
+        "系统",
+        "无脑爽"
+      ],
+      "genre_tags": [
+        "都市",
+        "现代言情"
+      ],
+      "plot_tags": [
+        "系统"
+      ],
+      "character_tags": [],
+      "setting_tags": [
+        "校园"
+      ],
+      "style_tags": [],
+      "inferred_tags": [
+        "都市",
+        "现代言情",
+        "系统",
+        "校园"
+      ],
+      "abstract": "【嘴臭女律师+追夫火葬场+系统+绝不憋屈+姐系女友+无脑爽】从大学开始，赵阳就和许诺一开始恋爱长跑。...",
+      "status": "完结",
+      "creation_status": 0,
+      "completion_type": "基准快照",
+      "first_seen_date": "2027-01-02",
+      "completed_detected_date": null,
+      "last_chapter_time": "1798858168",
+      "word_count": ".",
+      "read_count": ".读",
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o2a7e66cecd8492ab8d9f48a43f5a787f~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948479&x-signature=3JjA7PAh5M4R2CcidED5JZ1gm9Q%3D",
+      "book_url": "https://fanqienovel.com/page/7620770352196488254",
+      "rank_change": "new",
+      "history_days": 1
+    },
+    {
+      "rank": 12,
+      "book_id": "7714336486685953086",
+      "book_name": "香江亡徒始武圣",
+      "author": "需笔",
+      "gender": "未知",
+      "primary_tag": "都市高武",
+      "secondary_tags": [
+        "规则怪谈",
+        "都市江湖",
+        "无限流",
+        "都市",
+        "现代"
+      ],
+      "all_tags": [
+        "都市高武",
+        "规则怪谈",
+        "都市江湖",
+        "无限流",
+        "都市",
+        "现代"
+      ],
+      "official_tags": [
+        "都市高武",
+        "规则怪谈",
+        "都市江湖",
+        "无限流",
+        "都市"
+      ],
+      "genre_tags": [
+        "都市"
+      ],
+      "plot_tags": [
+        "无限流"
+      ],
+      "character_tags": [],
+      "setting_tags": [
+        "现代"
+      ],
+      "style_tags": [],
+      "inferred_tags": [
+        "都市",
+        "无限流",
+        "现代"
+      ],
+      "abstract": "【九十年代港岛】 + 【都市高武】 + 【无限流】+ 【硬核国术】 + 【杀伐果断】1993年，台风...",
+      "status": "完结",
+      "creation_status": 0,
+      "completion_type": "基准快照",
+      "first_seen_date": "2027-01-02",
+      "completed_detected_date": null,
+      "last_chapter_time": "1798856720",
+      "word_count": ".",
+      "read_count": "未读",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o9eaafc2851d14b46b7bb7d1dd04f303f~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948480&x-signature=ZxO7PSbdRdds2DSSrZ%2BAS%2F2GtUs%3D",
+      "book_url": "https://fanqienovel.com/page/7714336486685953086",
+      "rank_change": "new",
+      "history_days": 1
+    },
+    {
+      "rank": 13,
+      "book_id": "7722482162468916248",
+      "book_name": "穿恶毒嫡姐，怎府团宠",
+      "author": "嘤嘤怪",
+      "gender": "未知",
+      "primary_tag": "古言脑洞",
+      "secondary_tags": [
+        "古代言情",
+        "异世穿越",
+        "嫡女",
+        "团宠",
+        "科幻末世",
+        "系统",
+        "穿越",
+        "末世",
+        "爽文"
+      ],
+      "all_tags": [
+        "古言脑洞",
+        "古代言情",
+        "异世穿越",
+        "嫡女",
+        "团宠",
+        "科幻末世",
+        "系统",
+        "穿越",
+        "末世",
+        "爽文"
+      ],
+      "official_tags": [
+        "古言脑洞",
+        "古代言情",
+        "异世穿越",
+        "嫡女",
+        "团宠"
+      ],
+      "genre_tags": [
+        "科幻末世"
+      ],
+      "plot_tags": [
+        "系统",
+        "穿越"
+      ],
+      "character_tags": [],
+      "setting_tags": [
+        "末世"
+      ],
+      "style_tags": [
+        "爽文"
+      ],
+      "inferred_tags": [
+        "科幻末世",
+        "系统",
+        "穿越",
+        "末世",
+        "爽文"
+      ],
+      "abstract": "【穿书系统】+【迪化脑补】+【修罗场团宠】+【打脸虐渣】末世满级异能者沈青梧绑定“恶女送死系统”，必...",
+      "status": "完结",
+      "creation_status": 0,
+      "completion_type": "基准快照",
+      "first_seen_date": "2027-01-02",
+      "completed_detected_date": null,
+      "last_chapter_time": "1798856708",
+      "word_count": ".",
+      "read_count": "未读",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2oaa1ab11620443851629b1b98b7cac658~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948481&x-signature=ovzZUqkOUy9z9idjGipZapon6Fw%3D",
+      "book_url": "https://fanqienovel.com/page/7722482162468916248",
+      "rank_change": "new",
+      "history_days": 1
+    },
+    {
+      "rank": 14,
+      "book_id": "7683196182163639358",
+      "book_name": "夜罪共缄默",
+      "author": "罗蕾莱妖",
+      "gender": "未知",
+      "primary_tag": "双男主",
+      "secondary_tags": [
+        "纯爱",
+        "现代"
+      ],
+      "all_tags": [
+        "双男主",
+        "纯爱",
+        "现代"
+      ],
+      "official_tags": [
+        "双男主",
+        "纯爱",
+        "现代"
+      ],
+      "genre_tags": [],
+      "plot_tags": [],
+      "character_tags": [],
+      "setting_tags": [],
+      "style_tags": [],
+      "inferred_tags": [],
+      "abstract": "重案支队长陆峥身负灭门旧案血海执念，首席法医温叙携恩师蒙冤的隐秘入局。观念相悖的二人被迫联手勘破连环...",
+      "status": "完结",
+      "creation_status": 0,
+      "completion_type": "基准快照",
+      "first_seen_date": "2027-01-02",
+      "completed_detected_date": null,
+      "last_chapter_time": "1798856543",
+      "word_count": ".",
+      "read_count": "未读",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o49888944a89ad761bfd89fda299ae9e3~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948482&x-signature=7gS7gRSMODCqp%2BkFchDFGXAt%2FUs%3D",
+      "book_url": "https://fanqienovel.com/page/7683196182163639358",
+      "rank_change": "new",
+      "history_days": 1
+    },
+    {
+      "rank": 15,
+      "book_id": "7647907271556467736",
+      "book_name": "算崩灾",
+      "author": "云姣",
+      "gender": "未知",
+      "primary_tag": "悬疑脑洞",
+      "secondary_tags": [
+        "悬疑",
+        "风水秘术",
+        "天灾",
+        "灵异"
+      ],
+      "all_tags": [
+        "悬疑脑洞",
+        "悬疑",
+        "风水秘术",
+        "天灾",
+        "灵异"
+      ],
+      "official_tags": [
+        "悬疑脑洞",
+        "悬疑",
+        "风水秘术",
+        "天灾",
+        "灵异"
+      ],
+      "genre_tags": [],
+      "plot_tags": [],
+      "character_tags": [],
+      "setting_tags": [],
+      "style_tags": [],
+      "inferred_tags": [],
+      "abstract": "“卧槽！快看后面那辆大货车！”“完了完了，这波没了！”正在过马路的钟离尘墟听到尖叫声，扭头一看——一...",
+      "status": "完结",
+      "creation_status": 0,
+      "completion_type": "基准快照",
+      "first_seen_date": "2027-01-02",
+      "completed_detected_date": null,
+      "last_chapter_time": "1798855811",
+      "word_count": ".",
+      "read_count": "未读",
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o565fdab4e138340a2a56024ed28d109f~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948482&x-signature=aaipqdPyJ9BpEXZhWFCzxS81E2o%3D",
+      "book_url": "https://fanqienovel.com/page/7647907271556467736",
       "rank_change": null,
       "history_days": 2
     },
     {
-      "rank": 13,
-      "book_id": "7693091854874577944",
-      "book_name": "待考",
-      "author": "申流",
-      "gender": "未知",
-      "primary_tag": "女频悬疑",
-      "secondary_tags": [
-        "乡村",
-        "推理",
-        "破案"
-      ],
-      "all_tags": [
-        "女频悬疑",
-        "乡村",
-        "推理",
-        "破案"
-      ],
-      "official_tags": [
-        "女频悬疑",
-        "乡村",
-        "推理",
-        "破案"
-      ],
-      "genre_tags": [],
-      "plot_tags": [],
-      "character_tags": [],
-      "setting_tags": [],
-      "style_tags": [],
-      "inferred_tags": [],
-      "abstract": "停职待查的市局法医苏昭连夜赶回长庚村奔丧，父亲苏长庚却被草草定性为守夜时心梗发作。守夜人一句",
-      "status": "完结",
-      "creation_status": 0,
-      "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
-      "completed_detected_date": null,
-      "last_chapter_time": "1798772433",
-      "word_count": ".",
-      "read_count": "未读",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o48d74c880387278f2a2c091aea1019dd~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863818&x-signature=8w2ah2MNKPvca3joI%2FnMHySRuDY%3D",
-      "book_url": "https://fanqienovel.com/page/7693091854874577944",
-      "rank_change": null,
-      "history_days": 4
-    },
-    {
-      "rank": 14,
-      "book_id": "7673415889546398745",
-      "book_name": "刀笔吏",
-      "author": "星河观澜",
-      "gender": "未知",
-      "primary_tag": "历史古代",
-      "secondary_tags": [
-        "历史",
-        "架空"
-      ],
-      "all_tags": [
-        "历史古代",
-        "历史",
-        "架空"
-      ],
-      "official_tags": [
-        "历史古代",
-        "历史",
-        "架空"
-      ],
-      "genre_tags": [],
-      "plot_tags": [],
-      "character_tags": [],
-      "setting_tags": [],
-      "style_tags": [],
-      "inferred_tags": [],
-      "abstract": "十年前，掌天下漕账的沈氏被构陷通敌，满门获罪，唯有幼子沈惊鸿活了下来。十年后，他改名季安，考入户部，...",
-      "status": "完结",
-      "creation_status": 0,
-      "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
-      "completed_detected_date": null,
-      "last_chapter_time": "1798772432",
-      "word_count": ".",
-      "read_count": "未读",
-      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o107c53de6ea576ab9507f12bb3196bd0~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863819&x-signature=q3YCoTnXP2b%2FhVUn70qLW0VPPFU%3D",
-      "book_url": "https://fanqienovel.com/page/7673415889546398745",
-      "rank_change": null,
-      "history_days": 7
-    },
-    {
-      "rank": 15,
-      "book_id": "7651128690100685849",
-      "book_name": "",
-      "author": "喆圣",
-      "gender": "未知",
-      "primary_tag": "传统玄幻",
-      "secondary_tags": [
-        "玄幻",
-        "架空",
-        "东方玄幻"
-      ],
-      "all_tags": [
-        "传统玄幻",
-        "玄幻",
-        "架空",
-        "东方玄幻"
-      ],
-      "official_tags": [
-        "传统玄幻",
-        "玄幻",
-        "架空",
-        "东方玄幻"
-      ],
-      "genre_tags": [],
-      "plot_tags": [],
-      "character_tags": [],
-      "setting_tags": [],
-      "style_tags": [],
-      "inferred_tags": [],
-      "abstract": "八十一家锁死修行资格，二十七部把人押进税役矿炉，九州法网追捕每一个无家之人。陈不周原是式微旁脉少年，...",
-      "status": "完结",
-      "creation_status": 0,
-      "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
-      "completed_detected_date": null,
-      "last_chapter_time": "1798772432",
-      "word_count": ".",
-      "read_count": "未读",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2o28c8284e754ac671ab2eee6ccaaa77a0~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863820&x-signature=R9IQTPZgT0CbAN0xczM%2FaJhF6Ik%3D",
-      "book_url": "https://fanqienovel.com/page/7651128690100685849",
-      "rank_change": null,
-      "history_days": 6
-    },
-    {
       "rank": 16,
-      "book_id": "7704250384121875480",
-      "book_name": "拒嫁鬼王？连夜抓冥婚",
-      "author": "蓝鸢桦",
+      "book_id": "7652968711774555198",
+      "book_name": "疯批厨顶流综艺熬汤",
+      "author": "喜欢灰鹑凡",
       "gender": "未知",
-      "primary_tag": "玄幻言情",
+      "primary_tag": "都市日常",
       "secondary_tags": [
-        "幻想言情",
-        "古色古香"
+        "都市",
+        "美食",
+        "娱乐圈",
+        "打脸"
       ],
       "all_tags": [
-        "玄幻言情",
-        "幻想言情",
-        "古色古香"
+        "都市日常",
+        "都市",
+        "美食",
+        "娱乐圈",
+        "打脸"
       ],
       "official_tags": [
-        "玄幻言情",
-        "幻想言情",
-        "古色古香"
+        "都市日常",
+        "都市",
+        "美食",
+        "娱乐圈",
+        "打脸"
       ],
-      "genre_tags": [],
-      "plot_tags": [],
+      "genre_tags": [
+        "娱乐圈"
+      ],
+      "plot_tags": [
+        "美食"
+      ],
       "character_tags": [],
       "setting_tags": [],
       "style_tags": [],
-      "inferred_tags": [],
-      "abstract": "苏晚棠死后变成游魂。最大的愿望就是远离生前那个日日找茬的世家公子谢寂渊。谁知她刚飘出坟头，就被人用冥...",
+      "inferred_tags": [
+        "娱乐圈",
+        "美食"
+      ],
+      "abstract": "疯批厨神沈昭隐姓埋名闯入顶流美食综艺，一锅慢熬七日的牛骨汤掀翻全场。顶流虞临在她面前第一次放下人设，...",
       "status": "完结",
       "creation_status": 0,
       "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
+      "first_seen_date": "2027-01-02",
       "completed_detected_date": null,
-      "last_chapter_time": "1798772427",
-      "word_count": ".",
+      "last_chapter_time": "1798855761",
+      "word_count": ".",
       "read_count": "未读",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o22df088970e734a9f41a37204f1dbc2e~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863820&x-signature=IvhqCgvRTUKmDbVcYS29VFgOoBQ%3D",
-      "book_url": "https://fanqienovel.com/page/7704250384121875480",
+      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2ocd9619ed39bf2c566c8b75de40b6e5c5~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948483&x-signature=ARFqVCQUP0DCiJDWG9oWNcNsk4A%3D",
+      "book_url": "https://fanqienovel.com/page/7652968711774555198",
       "rank_change": null,
       "history_days": 3
     },
     {
       "rank": 17,
-      "book_id": "7693900515985345560",
-      "book_name": "兽医",
-      "author": "参博司徒睿",
+      "book_id": "7686739926393555992",
+      "book_name": "规叛晓铭",
+      "author": "苏铭",
       "gender": "未知",
-      "primary_tag": "都市日常",
-      "secondary_tags": [
-        "乡村",
-        "神医"
-      ],
-      "all_tags": [
-        "都市日常",
-        "乡村",
-        "神医"
-      ],
-      "official_tags": [
-        "都市日常",
-        "乡村",
-        "神医"
-      ],
+      "primary_tag": "未分类",
+      "secondary_tags": [],
+      "all_tags": [],
+      "official_tags": [],
       "genre_tags": [],
       "plot_tags": [],
       "character_tags": [],
       "setting_tags": [],
       "style_tags": [],
       "inferred_tags": [],
-      "abstract": "许大年，二十八岁，磨盘村兽医站唯一的在编兽医。村长闪了腰，全村把他架上了炕头——从此十里八乡都知道：...",
+      "abstract": "新作品出炉，欢迎大家前往番茄小说阅读我的作品，希望大家能够喜欢，你们的关注是我写作的动力，我会努力讲...",
       "status": "完结",
       "creation_status": 0,
       "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
+      "first_seen_date": "2027-01-02",
       "completed_detected_date": null,
-      "last_chapter_time": "1798772427",
-      "word_count": ".",
+      "last_chapter_time": "1798855372",
+      "word_count": "",
       "read_count": "未读",
-      "thumb_url": "https://p9-novel-sign.byteimg.com/novel-pic/p2od80913b6c45cfa94cb4d0c05d6617c66~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863821&x-signature=NIaTX7IhPw4anNX22v6nFzApobU%3D",
-      "book_url": "https://fanqienovel.com/page/7693900515985345560",
-      "rank_change": null,
-      "history_days": 3
+      "thumb_url": "https://p3-novel-sign.byteimg.com/novel-pic/p2o326250a03c94269f700f99363995c06a~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948484&x-signature=sURJhpNEHRqsh4IRuBgLCfuYtRc%3D",
+      "book_url": "https://fanqienovel.com/page/7686739926393555992",
+      "rank_change": "new",
+      "history_days": 1
     },
     {
       "rank": 18,
-      "book_id": "7282936984132127744",
-      "book_name": "追寻",
-      "author": "麦田遛狗李",
+      "book_id": "7646058935245343769",
+      "book_name": "刚猪妖，庭逼取",
+      "author": "陈二哥",
       "gender": "未知",
-      "primary_tag": "科幻末世",
+      "primary_tag": "玄幻脑洞",
       "secondary_tags": [
-        "末世",
-        "求生",
-        "末日求生"
+        "玄幻",
+        "系统",
+        "重生",
+        "西游衍生"
       ],
       "all_tags": [
-        "科幻末世",
-        "末世",
-        "求生",
-        "末日求生"
+        "玄幻脑洞",
+        "玄幻",
+        "系统",
+        "重生",
+        "西游衍生"
       ],
       "official_tags": [
-        "科幻末世",
-        "末世",
-        "求生",
-        "末日求生"
+        "玄幻脑洞",
+        "玄幻",
+        "系统",
+        "重生",
+        "西游衍生"
       ],
       "genre_tags": [],
       "plot_tags": [],
@@ -900,19 +918,19 @@
       "setting_tags": [],
       "style_tags": [],
       "inferred_tags": [],
-      "abstract": "死人身上能捞出东西，这事只有阿耑知道。他十八岁，在七坎最底下收尸，一天挣三粒渣，够活三个白天。他胸口...",
+      "abstract": "朱天蓬本是天庭基建司灵脉营造使，因发现灵脉钳制计划，被上司出卖，背上“调戏嫦娥”的污名，贬下界错投猪...",
       "status": "完结",
       "creation_status": 0,
       "completion_type": "基准快照",
-      "first_seen_date": "2027-01-01",
+      "first_seen_date": "2027-01-02",
       "completed_detected_date": null,
-      "last_chapter_time": "1798771638",
-      "word_count": ".",
+      "last_chapter_time": "1798855210",
+      "word_count": ".",
       "read_count": "未读",
-      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o5c7439ad118ddd84472fb80f7075a017~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798863822&x-signature=WLLJG2LO%2BmhQdFuqs3xmk81a8Go%3D",
-      "book_url": "https://fanqienovel.com/page/7282936984132127744",
-      "rank_change": "new",
-      "history_days": 1
+      "thumb_url": "https://p6-novel-sign.byteimg.com/novel-pic/p2o171af2c7f60339009d726950618c4fb9~tplv-resize:225:300.image?lk3s=191c1ecc&x-expires=1798948485&x-signature=HfFnx1dZ4cFOgglSkR%2BqQqa%2Fhy8%3D",
+      "book_url": "https://fanqienovel.com/page/7646058935245343769",
+      "rank_change": null,
+      "history_days": 6
     }
   ]
 }
